@@ -1,0 +1,19 @@
+# LLM and AI frameworks
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-anthropic>=0.1.0
+langchain-community>=0.0.20
+
+# Task Management Systems
+jira>=3.5.0
+requests>=2.31.0
+
+# Document parsing
+python-docx>=1.1.0
+PyPDF2>=3.0.0
+markdown>=3.5.0
+
+# Configuration and utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
